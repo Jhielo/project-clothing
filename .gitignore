@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+
+# Admin password hash and session key. Never commit this.
+data/auth.json
+*.tmp

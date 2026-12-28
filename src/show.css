@@ -1,0 +1,12 @@
+/* Backdrops lie in one layer and garments in another, so each can change in its own time. See show.ts. */
+.layer, .wall, .plate, .reveal { position: absolute; inset: 0; overflow: hidden; }
+.wall, .reveal { will-change: transform; }
+.wall { background: radial-gradient(ellipse at 45% 38%, #ffffff1f, transparent 55%), linear-gradient(transparent 55%, #0000004d), var(--wall); }
+.rim { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: #ffffff8c; stroke-width: 2.5; }
+.slide, .shine { position: absolute; inset: 0; }
+.shine { background: #ffffff80; }
+.word { position: absolute; top: 7%; width: 100%; text-align: center; white-space: nowrap; color: var(--word); font-size: 25vw; line-height: 1; font-weight: 900; font-stretch: 50%; }
+.figure, .shade { position: absolute; top: 0; left: 0; transform-origin: 0 0; }
+.shade { opacity: .4; max-width: none; }
+.figure img { display: block; width: 100%; height: 100%; }
+.figure.cropped { -webkit-mask-image: linear-gradient(#000 86%, transparent); mask-image: linear-gradient(#000 86%, transparent); }

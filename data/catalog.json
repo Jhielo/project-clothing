@@ -1,0 +1,70 @@
+[
+  {
+    "id": "tech-jacket",
+    "name": "Tech Jacket",
+    "variants": [
+      {
+        "name": "Black",
+        "wall": "#303238",
+        "front": "/uploads/906c6b20ebd98dfe5f9b8915.webp",
+        "back": "/uploads/c988c9c25fa4efb3db2180ea.webp"
+      },
+      {
+        "name": "Grey",
+        "wall": "#94979d",
+        "front": "/uploads/5cae5569d6ede87be3eb5766.webp",
+        "back": "/uploads/7a0f4faaa441e16e9abde713.webp"
+      },
+      {
+        "name": "White",
+        "wall": "#d9d6cf",
+        "front": "/uploads/586e83b7abf720ee3e697391.webp",
+        "back": "/uploads/5ca4af1e05d1c72ba71689bf.webp"
+      },
+      {
+        "name": "Red",
+        "wall": "#b83620",
+        "front": "/uploads/b5bd861a89314204eca3cb6b.webp",
+        "back": "/uploads/e3cfa961937789ef3171529d.webp"
+      }
+    ],
+    "link": "",
+    "headline": "Built for\nthe storm",
+    "desc": "Hooded shell with reflective shoulder lines, cargo pockets and buckle straps. Water resistant, light and durable.",
+    "price": "1000php",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "visible": true
+  },
+  {
+    "id": "blackrose-esports-jersey",
+    "name": "Blackrose Esports Jersey",
+    "variants": [
+      {
+        "name": "Black",
+        "wall": "#313236",
+        "front": "/uploads/772a6416cfd83f43d095c7b2.webp",
+        "back": "/uploads/bf27e2586d31a60e5899544d.webp"
+      }
+    ],
+    "link": "",
+    "headline": "Every Rose Has Its Thorns.",
+    "desc": "Dominate the lobby in the official Blackrose team jersey. Designed with lightweight, ultra-comfortable mesh and bold obsidian accents, it’s made for players who play sharp and leave a mark.",
+    "price": "800php",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "visible": true
+  }
+]
